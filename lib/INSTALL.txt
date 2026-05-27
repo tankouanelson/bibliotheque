@@ -1,0 +1,14 @@
+=== INSTALLATION DE FPDF ===
+
+Option 1 - Téléchargement manuel (recommandé pour XAMPP) :
+  1. Aller sur : http://www.fpdf.org/en/download.php
+  2. Télécharger fpdf184.zip
+  3. Extraire le fichier fpdf.php
+  4. Copier fpdf.php dans ce dossier : bibliotheque/lib/fpdf.php
+
+Option 2 - Via Composer (si disponible) :
+  cd bibliotheque/
+  composer require setasign/fpdf
+  Puis modifier la ligne require dans facture_pdf.php
+
+Une fois FPDF installé, les factures PDF seront générées automatiquement.

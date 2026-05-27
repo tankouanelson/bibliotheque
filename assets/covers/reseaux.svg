@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 280" width="200" height="280">
+  <defs>
+    <linearGradient id="g" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0A2A1A"/>
+      <stop offset="100%" stop-color="#1A6A4A"/>
+    </linearGradient>
+    <linearGradient id="top" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="rgba(255,255,255,0.12)"/>
+      <stop offset="100%" stop-color="rgba(255,255,255,0)"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Fond -->
+  <rect width="200" height="280" fill="url(#g)" rx="2"/>
+  <rect width="200" height="280" fill="url(#top)" rx="2"/>
+
+  <!-- Reliure -->
+  <rect x="0" y="0" width="12" height="280" fill="rgba(0,0,0,0.3)" rx="2"/>
+  <rect x="12" y="0" width="1.5" height="280" fill="rgba(255,255,255,0.08)"/>
+
+  <!-- Bordure intérieure décorative -->
+  <rect x="18" y="12" width="174" height="256" fill="none" stroke="rgba(255,255,255,0.12)" stroke-width="1" rx="2"/>
+  <rect x="22" y="16" width="166" height="248" fill="none" stroke="rgba(255,255,255,0.06)" stroke-width="0.5" rx="1"/>
+
+  <!-- Bandeau auteur -->
+  <rect x="12" y="0" width="188" height="44" fill="rgba(0,0,0,0.35)"/>
+  <line x1="12" y1="44" x2="200" y2="44" stroke="rgba(255,255,255,0.15)" stroke-width="0.5"/>
+  <text x="106" y="16" font-family="'Arial Narrow',Arial,sans-serif" font-size="8"
+        fill="rgba(255,255,255,0.45)" text-anchor="middle" letter-spacing="2.5" font-weight="400">KEYCE BIBLIOTHEQUE</text>
+  <text x="106" y="33" font-family="Georgia,'Times New Roman',serif" font-size="12"
+        fill="rgba(255,255,255,0.88)" text-anchor="middle" font-weight="700">Andrew Tanenbaum</text>
+
+  <!-- Ligne déco centrale -->
+  <line x1="35" y1="140" x2="165" y2="140" stroke="rgba(255,255,255,0.2)" stroke-width="0.8"/>
+  <line x1="50" y1="143" x2="150" y2="143" stroke="rgba(255,255,255,0.1)" stroke-width="0.4"/>
+
+  <!-- Titre -->
+  <text x="106" y="170" font-family="Georgia,'Times New Roman',serif"
+        font-size="16" font-weight="700" font-style="italic"
+        fill="#FFFFFF" text-anchor="middle" opacity="0.97">Réseaux</text>
+  <text x="106" y="192" font-family="Georgia,'Times New Roman',serif"
+        font-size="16" font-weight="700" font-style="italic"
+        fill="#FFFFFF" text-anchor="middle" opacity="0.97">Informatiques</text>
+
+  <!-- Ligne déco bas -->
+  <line x1="50" y1="207" x2="150" y2="207" stroke="rgba(255,255,255,0.1)" stroke-width="0.4"/>
+  <line x1="35" y1="210" x2="165" y2="210" stroke="rgba(255,255,255,0.2)" stroke-width="0.8"/>
+
+  <!-- Bandeau bas -->
+  <rect x="12" y="252" width="188" height="28" fill="rgba(0,0,0,0.35)"/>
+  <line x1="12" y1="252" x2="200" y2="252" stroke="rgba(255,255,255,0.15)" stroke-width="0.5"/>
+  <text x="106" y="264" font-family="'Arial Narrow',Arial,sans-serif" font-size="7.5"
+        fill="rgba(255,255,255,0.35)" text-anchor="middle" letter-spacing="1">KnowledgeLib</text>
+  <text x="106" y="275" font-family="Georgia,serif" font-size="9" font-weight="700"
+        fill="rgba(255,255,255,0.55)" text-anchor="middle">2011</text>
+</svg>
